@@ -1,132 +1,251 @@
-# 💫 About Me:
 
-## 👋 About Me
+# 💫 About Me
 
-Hi, I'm **Mundru Vedavedya Ram** — an aspiring **Data Analyst** and a B.Tech CSE (Data Science) graduate from Anurag University.
+👋 Hi, I'm **Mundru Vedavedya Ram**, an aspiring **Data Analyst** and B.Tech graduate in Computer Science and Engineering (Data Science) from Anurag University, Hyderabad.
 
-I enjoy transforming raw data into meaningful insights using analytics, visualization, and machine learning. Passionate about solving real-world business problems through dashboards, predictive analytics, and data-driven decision-making.
+Aspiring Data Analyst with hands-on experience in **SQL, Python, Microsoft Excel, Power BI, Tableau, and Business Intelligence**. Skilled in data cleaning, exploratory data analysis (EDA), data visualization, dashboard development, and transforming complex datasets into actionable business insights.
 
-- 🌱 Currently learning: Advanced Power BI, SQL Optimization, and Machine Learning
-- 💻 Working on: Data Analytics, Business Intelligence, and Machine Learning Projects
-- 📊 Skilled in: Python, SQL, Excel, Power BI, Tableau
-- 🚀 Interested in: Data Analytics, Business Intelligence, AI, and Data Science
-- 🤝 Looking to collaborate on: Data Analytics and Dashboard Projects
-- 📫 Reach me at: **mundruvedavedyaram@gmail.com**
-- ⚡ Fun Fact: I enjoy discovering hidden insights in data and transforming them into interactive visualizations.
+💼 Completed Data Analytics internships at **iStudio** and **Codveda Technologies**, gaining practical experience in working with datasets, data analysis, data cleaning, dashboard development, and analytical projects.
 
----
+- 🌱 Currently Learning: Advanced Power BI, SQL Optimization, and Machine Learning
+- 💻 Working On: Data Analytics, Business Intelligence, and Machine Learning Projects
+- 📊 Skilled In: Python, SQL, Excel, Power BI, Tableau
+- 🚀 Interested In: Data Analytics, Business Intelligence, AI, and Data Science
+- 🤝 Open To: Collaborations on Data Analytics and Dashboard Projects
+- 📫 Email: **mundruvedavedyaram@gmail.com**
+- 📍 Location: Hyderabad, India
 
-## 🛠️ Tech Stack
-
-- **Languages:** Python, SQL, R
-- **Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib
-- **Visualization:** Power BI, Tableau, Excel
-- **Databases:** MySQL, MongoDB
-- **Tools:** Git, GitHub, VS Code, Jupyter Notebook
+🎯 **My Goal:** To transform raw data into actionable insights and build intelligent solutions that help organizations grow and innovate.
 
 ---
 
-## 📌 Featured Projects
+# 🎓 Education
 
-### 🎬 IMDb Movie Sales Analysis Dashboard | Power BI
-- Developed an interactive dashboard using Microsoft Power BI to analyze IMDb movie data.
+### 🎓 Bachelor of Technology (B.Tech)
+**Computer Science and Engineering – Data Science**
+
+Anurag University, Hyderabad, Telangana
+
+📅 2022 – 2026
+
+### 🏫 Intermediate (Class XII)
+
+Sri Chaitanya Junior College, Tarnaka
+
+📅 2020 – 2022
+
+### 🏫 Secondary School (Class X)
+
+Bhashyam High School, Rao Nagar
+
+📅 2019 – 2020
+
+---
+
+# 💼 Internship Experience
+
+### 1. iStudio – Data Analytics Intern
+
+- Worked with real-world datasets and performed data cleaning and preprocessing.
+- Conducted exploratory data analysis to identify trends and patterns.
+- Developed interactive dashboards using Power BI.
+- Generated meaningful insights to support data-driven decision-making.
+
+### 2. Codveda Technologies – Data Analysis Intern
+
+- Gained practical exposure to data analysis and data processing.
+- Worked on analytical tasks and project-based learning.
+- Applied data analytics techniques to explore and interpret datasets.
+- Strengthened practical knowledge of data analysis workflows.
+
+---
+
+# 🚀 Featured Projects
+
+### 1. 📱 [Indian Smartphone Price Analysis API](https://github.com/vedavedyaram/Indian-Smartphone-Price-Analysis-API)
+
+**Technologies:** Python, FastAPI, REST API, Pydantic, CSV
+
+- Developed a FastAPI-based REST API for Indian smartphone data management.
+- Implemented CRUD operations for smartphone records.
+- Added brand and model search functionality.
+- Implemented price filtering and Pydantic data validation.
+- Used CSV files for data storage and management.
+
+🔗 **[View Project on GitHub](https://github.com/vedavedyaram/Indian-Smartphone-Price-Analysis-API)**
+
+---
+
+### 2. 🛒 [Flipkart E-Commerce Price & Discount Analysis](https://github.com/vedavedyaram/Flipkart-E-Commerce-Price-Discount-Analysis)
+
+**Technologies:** Python, SQL, Pandas, Data Analysis
+
+- Analyzed e-commerce product pricing and discount patterns.
+- Performed data cleaning and exploratory data analysis.
+- Used SQL queries to extract meaningful business insights.
+- Explored product pricing and discount trends.
+
+🔗 **[View Project on GitHub](https://github.com/vedavedyaram/Flipkart-E-Commerce-Price-Discount-Analysis)**
+
+---
+
+### 3. ✈️ [Airline Passenger Satisfaction Analysis](https://github.com/vedavedyaram/Airline-Passenger-Satisfaction-Analysis)
+
+**Technologies:** Python, Pandas, MySQL, Power BI
+
+- Developed an end-to-end data analytics project.
+- Analyzed airline passenger satisfaction and customer behaviour.
+- Explored travel patterns and service quality.
+- Created interactive Power BI dashboards to present insights.
+
+🔗 **[View Project on GitHub](https://github.com/vedavedyaram/Airline-Passenger-Satisfaction-Analysis)**
+
+---
+
+### 4. 🚗 [Road Accident Severity Analysis](https://github.com/vedavedyaram/Road-accident-severity-analysis)
+
+**Technologies:** Python, Pandas, NumPy, EDA
+
+- Analyzed road accident severity and accident patterns.
+- Explored driver details, road conditions, and weather patterns.
+- Performed data cleaning and exploratory data analysis.
+- Identified trends to support road safety analysis.
+
+🔗 **[View Project on GitHub](https://github.com/vedavedyaram/Road-accident-severity-analysis)**
+
+---
+
+### 5. 🛍️ [E-Commerce Customer Behavior Analysis](https://github.com/vedavedyaram/Ecommerce-customer-behavior-analysis)
+
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn
+
+- Analyzed customer purchasing behaviour and engagement.
+- Performed data cleaning and exploratory data analysis.
+- Identified purchasing patterns and customer preferences.
+- Created visualizations to communicate analytical findings.
+
+🔗 **[View Project on GitHub](https://github.com/vedavedyaram/Ecommerce-customer-behavior-analysis)**
+
+---
+
+### 6. 📊 [Data Science Analysis Dashboard](https://github.com/vedavedyaram/Data-Science-Analysis)
+
+**Technologies:** Power BI, Data Visualization, Business Intelligence
+
+- Developed an interactive Power BI dashboard.
+- Explored datasets to identify meaningful trends and patterns.
+- Created visualizations to communicate analytical insights.
+- Presented data through interactive dashboard elements.
+
+🔗 **[View Project on GitHub](https://github.com/vedavedyaram/Data-Science-Analysis)**
+
+---
+
+### 7. 🎬 [IMDb Movie Sales Analysis Dashboard](https://github.com/vedavedyaram/Movie-Sales-Analysis)
+
+**Technologies:** Power BI, DAX, Power Query, Data Visualization
+
+- Developed an interactive dashboard to analyze IMDb movie data.
 - Explored movie ratings, genres, revenue, and audience voting patterns.
-- Analyzed top-performing movies and directors based on available metrics.
-- Investigated relationships between ratings, runtime, votes, and box-office revenue.
-- Created data visualizations to identify movie performance trends and audience preferences.
+- Analyzed top-performing movies and directors.
+- Investigated relationships between ratings, runtime, votes, and revenue.
+- Identified movie performance trends and audience preferences.
 
-### 📊 Data Science Analysis Dashboard | Power BI
-- Developed a Power BI dashboard to explore data and present meaningful insights through interactive visualizations.
-- Applied data analysis and visualization techniques to identify patterns and trends.
-- Used Power BI features to organize and present analytical information clearly.
-- Focused on transforming raw data into useful insights for data-driven decision-making.
-- Demonstrated practical skills in dashboard development, data exploration, and visualization.
+🔗 **[View Project on GitHub](https://github.com/vedavedyaram/Movie-Sales-Analysis)**
 
-### 📦 Supply Chain Performance & Sales Analytics Dashboard
-- Built an interactive dashboard using **Python, SQL, Power BI, and Excel**.
-- Cleaned, transformed, and analyzed supply chain and sales datasets.
-- Tracked KPIs including Sales, Profit, Delivery Performance, Inventory, and Order Trends.
-- Developed interactive visualizations to support business decision-making.
-- Identified operational bottlenecks and recommended data-driven improvements.
-
-### 🛒 E-Commerce Sales Analysis for Data-Driven Decision Making
-- Performed data cleaning, preprocessing, and exploratory data analysis (EDA).
-- Analyzed customer purchasing behavior, sales trends, and product performance.
-- Created interactive dashboards using **Power BI, Tableau, and Excel**.
-- Generated business insights to improve customer engagement and sales performance.
-- Utilized Python and SQL for efficient data analysis and reporting.
-
-### 📈 Sales Forecasting Using Machine Learning
-- Developed predictive models using Linear Regression and other machine learning algorithms.
-- Performed feature engineering, data preprocessing, and model optimization.
-- Evaluated model performance using MAE, RMSE, and R² Score.
-- Visualized actual versus predicted sales trends using Matplotlib.
-- Built forecasting models to support future business planning.
-
-### 🏢 Enterprise Data Reconciliation Project
-- Automated reconciliation of enterprise datasets from multiple business sources.
-- Identified duplicate, missing, and inconsistent records using Python and SQL.
-- Improved data quality through validation and reconciliation techniques.
-- Generated reconciliation reports for accurate business reporting.
-- Reduced manual effort by automating data comparison processes.
-
-### 🛍️ Retail Sales Analysis
-- Conducted retail sales analysis using Python, SQL, and Excel.
-- Analyzed regional sales performance and customer purchasing patterns.
-- Built dashboards to monitor revenue, profit, and sales growth.
-- Identified top-performing products and seasonal sales trends.
-- Generated actionable insights to support strategic business decisions.
-
-### 🤖 Smart LogAI – AI-Based IT Incident Analysis System
-- Processed and analyzed over **50,000+ IT log records** using NLP techniques.
-- Performed text preprocessing, tokenization, and feature extraction.
-- Developed AI-powered models for incident classification and anomaly detection.
-- Automated log summarization and incident analysis using machine learning.
-- Improved operational efficiency through intelligent log analytics.
 ---
 
-## 🏆 Certifications
+# 🛠️ Technical Skills
+
+### Programming Languages
+Python | SQL | R
+
+### Python Libraries
+Pandas | NumPy | Scikit-learn | Matplotlib | Seaborn
+
+### Data Visualization & BI
+Power BI | Tableau | Microsoft Excel
+
+### Databases
+MySQL | MongoDB
+
+### Data Analytics
+- Data Cleaning
+- Data Transformation
+- Exploratory Data Analysis (EDA)
+- Statistical Analysis
+- Data Visualization
+- Dashboard Development
+- KPI Reporting
+- Business Intelligence
+
+### Machine Learning
+- Regression
+- Classification
+- Predictive Analytics
+- Model Evaluation
+
+### Development Tools
+Git | GitHub | VS Code | Jupyter Notebook
+
+---
+
+# 🏆 Certifications
 
 - Microsoft Certified: Power BI Data Analyst Associate
-- HackerRank: Python, SQL, Power BI, Advanced Excel
+- HackerRank: Python Certification
+- HackerRank: SQL Certification
+- HackerRank: Power BI Certification
+- HackerRank: Advanced Excel Certification
 - Infosys Springboard: Python, AI & SQL Certifications
 
 ---
 
-# 🌐 Socials
+# 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mvvram/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mvvram/)
 
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mundruvedavedyaram@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mundruvedavedyaram@gmail.com)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/vedavedyaram)
 
 ---
 
 # 💻 Tech Stack
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![SQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![SQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-white?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 ---
 
-# 📊 GitHub Stats
+# 📊 GitHub Statistics
 
-![](https://github-readme-stats.vercel.app/api?username=vedavedyaram&theme=tokyonight&show_icons=true)
+![](https://github-readme-stats.vercel.app/api?username=vedavedyaram&theme=tokyonight&show_icons=true&hide_border=true)
 
-![](https://streak-stats.demolab.com/?user=vedavedyaram&theme=tokyonight)
+![](https://streak-stats.demolab.com/?user=vedavedyaram&theme=tokyonight&hide_border=true)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=vedavedyaram&layout=compact&theme=tokyonight)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=vedavedyaram&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
+
+# 👀 Profile Visitors
 
 ![](https://komarev.com/ghpvc/?username=vedavedyaram&label=Profile%20Views&color=0e75b6&style=flat)
 
-⭐ **Thanks for visiting my GitHub profile! Feel free to explore my repositories and connect with me.**
+---
+
+⭐ **Thanks for visiting my GitHub profile!**
+
+💡 Feel free to explore my repositories, check out my projects, and connect with me.
+
+**Let's connect, collaborate, and turn data into meaningful insights!** 🚀
